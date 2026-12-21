@@ -24,19 +24,19 @@ export const platformLinks: PlatformLink[] = [
     name: "Airbnb",
     brand: "airbnb",
     url: "https://airbnb.com/h/nomadsnestcy",
-    subtitle: "4.81 ★ · Self check-in",
+    subtitle: "4.81 ★ · Our own local guidebook",
   },
   {
     name: "Booking.com",
     brand: "booking",
     url: "https://www.booking.com/hotel/cy/nomads-nest-quiet-flat-with-terrace-in-ayia-napa.html",
-    subtitle: "8.9 Fabulous",
+    subtitle: "8.9 Fabulous · 10% Genius discount",
   },
   {
     name: "HomeExchange",
     brand: "homeexchange",
     url: "https://www.homeexchange.com/holiday-home/2895395",
-    subtitle: "4.8 ★ · Swap homes or stay with GuestPoints",
+    subtitle: "4.8 ★ · 144 GuestPoints a night, or swap homes",
   },
 ];
 
