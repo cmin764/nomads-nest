@@ -109,7 +109,7 @@ export default function BookPage() {
                       <p className="font-heading italic font-light text-[18px] mb-0.5 text-nn-text">
                         {platform.name}
                       </p>
-                      <p className="text-[11px] font-light truncate text-nn-muted">
+                      <p className="text-[11px] font-light text-nn-muted">
                         {platform.subtitle}
                       </p>
                     </div>

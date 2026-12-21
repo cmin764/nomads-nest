@@ -19,30 +19,31 @@ export const pricingSeasons: PricingSeason[] = [
   { label: "December – February", price: "Closed", closed: true },
 ];
 
+// Ratings and GuestPoints are copied by hand from each listing, as of December 2026.
 export const platformLinks: PlatformLink[] = [
   {
     name: "Airbnb",
     brand: "airbnb",
     url: "https://airbnb.com/h/nomadsnestcy",
-    subtitle: "Superhost · 4.83 ★ · Self check-in",
+    subtitle: "4.81 ★ · Our own local guidebook",
   },
   {
     name: "Booking.com",
     brand: "booking",
     url: "https://www.booking.com/hotel/cy/nomads-nest-quiet-flat-with-terrace-in-ayia-napa.html",
-    subtitle: "9.7 Exceptional · 10/10 value for money",
+    subtitle: "8.9 Fabulous · 10% off for Genius members",
   },
   {
     name: "HomeExchange",
     brand: "homeexchange",
     url: "https://www.homeexchange.com/holiday-home/2895395",
-    subtitle: "Swap homes or stay with GuestPoints",
+    subtitle: "4.8 ★ · 144 GuestPoints a night, or swap homes",
   },
 ];
 
 export const fees = [
   { label: "Extra guests (3rd+)", value: "+€7 / person / night" },
-  { label: "Cleaning fee", value: "€70 compulsory" },
+  { label: "Cleaning fee", value: "€85 compulsory" },
 ];
 
 export const discounts = [

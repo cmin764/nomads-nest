@@ -508,7 +508,7 @@ description: `Photos of the ${categoryName} at Nomad's Nest, Ayia Napa.`
   │ December – February  closed  │
   └─────────────────────────────┘
 
-  [Cleaning fee €70]  [Extra guests (3rd+) +€7/night]   ← chips on surface-alt bg
+  [Cleaning fee €85]  [Extra guests (3rd+) +€7/night]   ← chips on surface-alt bg
   Weekly −5%  |  Monthly −30%                            ← gold italic chip
   4 guests max · 3 nights min                            ← Cormorant italic fine-print
 ```
@@ -519,13 +519,13 @@ description: `Photos of the ${categoryName} at Nomad's Nest, Ayia Napa.`
 
   ┌────────────────────────────────────────────────────┐
   │ Airbnb                                             │
-  │    Superhost · 4.83 ★ · Self check-in             │  →
+  │    4.81 ★ · Our own local guidebook               │  →
   ├ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ┤
   │ Having a discount code?                        ⌄  │  ← collapsible accordion
   └────────────────────────────────────────────────────┘
   ┌────────────────────────────────────────────────────┐
   │ Booking.com                                        │
-  │    9.7 Exceptional · 10/10 value for money        │  →
+  │    8.9 Fabulous · 10% off for Genius members      │  →
   └────────────────────────────────────────────────────┘
   ┌────────────────────────────────────────────────────┐
   │ HomeExchange                                       │
@@ -880,7 +880,7 @@ HomeExchange: https://www.homeexchange.com/holiday-home/2895395
 
 Fees & rules:
 - Extra guests: +€7/person/night
-- Cleaning fee: €70 (compulsory)
+- Cleaning fee: €85 (compulsory)
 - Weekly discount: 5%
 - Monthly discount: 30%
 - Maximum capacity: 4 persons

@@ -4,6 +4,7 @@ export interface GuideItem {
   heading?: boolean;   // renders as subsection h3
   note?: boolean;      // italic/muted - for soft notes
   url?: string;        // makes the whole item a link
+  indent?: boolean;    // nested under the item above
 }
 
 export interface GuideSection {
@@ -41,7 +42,12 @@ export const guideSections: GuideSection[] = [
     items: [
       { text: "Water & Energy", heading: true },
       { text: "Hot Water: Rooftop solar heater works like magic ☀️. Drag the knob to the left, wait a minute, and you'll have steaming hot water." },
-      { text: "If the water isn't hot, turn the boiler on 30 minutes before showering (bathroom wall switch). Turn it off after." },
+      { text: "On sunny days you shouldn't need the boiler for at least 2 to 3 showers in a row. From the 3rd person onwards, a boost is a safe bet." },
+      { text: "Need a boost? The timed switch on the bathroom wall heats the rooftop tank and turns itself off:" },
+      { text: "L4 (top): 2 hours, enough for everybody (all 4 guests).", indent: true },
+      { text: "L3: 1 hour, enough for 2 or more showers.", indent: true },
+      { text: "L2: 30 min, enough for a shower.", indent: true },
+      { text: "L1 (bottom): 15 min, a small boost.", indent: true },
       { text: "Water pump switch: kitchen wall near the stove. Do not turn it off. If pressure feels low, check the switch is ON." },
       { text: "Tap water: great for cooking 🍳. Use bottled water for drinking 💧", highlight: true },
       { text: "Electricity is precious on the island 💡. Keep windows and doors closed when the AC is running.", highlight: true },
@@ -53,7 +59,7 @@ export const guideSections: GuideSection[] = [
 
       { text: "Connectivity & Entertainment 📺🌐", heading: true },
       { text: "Wi-Fi password: check the intro text on the living area rounded table." },
-      { text: "HDMI cable for laptop in TV table's right bottom shelf, along with an Ethernet cable, USB adapter, and multi-socket power adapter. Put everything back after use." },
+      { text: "Cables and adapters (HDMI, Ethernet, USB, multi-socket power) are in the TV table drawers. Put everything back after use." },
       { text: "Socket adapters (UK to EU) already available in most plugs." },
       { text: "Pin your country of origin on the cork Earth globe if yours isn't already marked 🌎" },
     ],
@@ -69,7 +75,7 @@ export const guideSections: GuideSection[] = [
       { text: "If an essential item seems to be missing, it's most likely with our cleaner for washing/drying. Just let us know and we'll sort it out.", highlight: true },
 
       { text: "Cleaning Essentials", heading: true },
-      { text: "Wash dishes before leaving." },
+      { text: "Leaving the dishes washed is a lovely touch, though never required." },
       { text: "Clean the espresso machine after use. Fill with bottled water only (avoids limestone buildup). Discard any stuck coffee or milk from the utensils." },
       { text: "Washing machine: firmly push the lid until the lock icon appears, otherwise it won't start. Press and hold Start for 3 seconds to begin. Detergent and fabric softener are under the sink." },
     ],
@@ -99,7 +105,7 @@ export const guideSections: GuideSection[] = [
       { text: "Carbon monoxide detector: portable device on the bedroom glass table." },
 
       { text: "Trash & Pest Control", heading: true },
-      { text: "Take the trash out regularly (and before check-out) to the green dumpsters outside the complex, on the main street 🗑️" },
+      { text: "Take the trash out regularly to the green dumpsters outside the complex, on the main street. Doing it once more before check-out is a kind gesture, not a duty 🗑️" },
       { text: "⚠️ Do not leave trash in the complex unsupervised. Animals will come by and tear the bags apart.", highlight: true },
       { text: "If you're troubled by cats (or allergies), feel free to turn on the pest repellent on the terrace." },
 
@@ -134,9 +140,10 @@ export interface FarewellChecklistItem {
 export const farewellChecklistItems: FarewellChecklistItem[] = [
   { text: "Windows & doors closed" },
   { text: "AC, lights and appliances off" },
-  { text: "Fridge, cooker and water pump (kitchen wall) stay on. Bathroom boiler switch needs to stay off.", highlight: true },
-  { text: "Dishes clean" },
-  { text: "Trash out" },
+  { text: "Fridge, cooker and water pump (kitchen wall) stay on.", highlight: true },
   { text: "All keys back in the right lockbox" },
   { text: "Cipher scrambled before you go" },
 ];
+
+export const farewellNote =
+  "Washing your dishes and taking the trash out before you go is never required. We do love it when guests do: it says a lot about the kind of people we hope to host. 💙";

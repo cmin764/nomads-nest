@@ -103,7 +103,7 @@ Applied during all development, not just at review time.
 All page content is typed TypeScript constants — no CMS, no API calls. **Edit content here, not in components.**
 
 - `check-in-steps.ts`: `byCar: CheckInStep[]` (4 steps), `byFoot: CheckInStep[]` (6 steps). Both arrays end with two shared `sharedFinalSteps` (Main Entrance + Right Lockbox). Consumed by `DirectionsTabs`.
-- `guide-content.ts`: `guideSections: GuideSection[]` and `farewellChecklistItems: string[]`. `GuideItem` supports four flags: `heading` (h3), `highlight` (gold/bold — rules, warnings, fees), `note` (italic/muted), and `url` (link; external opens in new tab, internal uses Next.js `Link`).
+- `guide-content.ts`: `guideSections: GuideSection[]` and `farewellChecklistItems: string[]`. `GuideItem` supports five flags: `heading` (h3), `highlight` (gold/bold — rules, warnings, fees), `note` (italic/muted), and `url` (link; external opens in new tab, internal uses Next.js `Link`), and `indent` (nested under the item above).
 - `book-content.ts`: `pricingSeasons`, `platformLinks` (Airbnb / Booking.com / HomeExchange), `fees`, `discounts`, `limits`, `contactEmail`.
 - `listing-content.ts`: property stats, intro copy, amenity cards, reviews, and image references for the listing page.
 - `gallery-content.ts`: `allRooms: GalleryRoom[]` keyed by `GalleryCategory` slug, drives both the gallery index and per-room sub-pages.
@@ -185,7 +185,7 @@ To update (e.g. price change): edit the doc first, reflect in the data file, run
 
 ### Custom commands
 
-`.claude/skills/frontend-review/` — run `/frontend-review` before merging any branch. Performs a structured 7-step code review covering React/Next.js App Router patterns, TypeScript, Tailwind v4, caching, Server Actions, security (incl. CVE-2025-29927), accessibility, and project conventions.
+`.claude/skills/nest-review/`: run `/nest-review` before merging any branch. Performs a structured 7-step code review covering React/Next.js App Router patterns, TypeScript, Tailwind v4, caching, Server Actions, security (incl. CVE-2025-29927), accessibility, and project conventions.
 
 ## Known console violations
 
