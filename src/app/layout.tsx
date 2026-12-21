@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Cormorant, Raleway } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Header from "@/components/layout/header";
 import Footer from "@/components/layout/footer";
@@ -7,17 +7,25 @@ import ReducedMotionConfig from "@/components/motion-config";
 import { Analytics } from "@vercel/analytics/next";
 import { SITE_URL } from "@/lib/site";
 
-const raleway = Raleway({
+// Self-hosted (Fontsource) so builds never depend on a Google Fonts download, which has failed CI and Vercel.
+// next/font/local only accepts literal values, so each file is spelled out.
+const raleway = localFont({
   variable: "--font-body",
-  subsets: ["latin"],
-  weight: ["300", "400", "500"],
+  src: [
+    { path: "../../node_modules/@fontsource/raleway/files/raleway-latin-300-normal.woff2", weight: "300", style: "normal" },
+    { path: "../../node_modules/@fontsource/raleway/files/raleway-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "../../node_modules/@fontsource/raleway/files/raleway-latin-500-normal.woff2", weight: "500", style: "normal" },
+  ],
 });
 
-const cormorant = Cormorant({
+const cormorant = localFont({
   variable: "--font-heading-var",
-  subsets: ["latin"],
-  weight: ["300", "400"],
-  style: ["normal", "italic"],
+  src: [
+    { path: "../../node_modules/@fontsource/cormorant/files/cormorant-latin-300-normal.woff2", weight: "300", style: "normal" },
+    { path: "../../node_modules/@fontsource/cormorant/files/cormorant-latin-300-italic.woff2", weight: "300", style: "italic" },
+    { path: "../../node_modules/@fontsource/cormorant/files/cormorant-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "../../node_modules/@fontsource/cormorant/files/cormorant-latin-400-italic.woff2", weight: "400", style: "italic" },
+  ],
 });
 
 export const metadata: Metadata = {
