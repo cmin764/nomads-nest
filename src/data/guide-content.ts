@@ -41,7 +41,12 @@ export const guideSections: GuideSection[] = [
     items: [
       { text: "Water & Energy", heading: true },
       { text: "Hot Water: Rooftop solar heater works like magic ☀️. Drag the knob to the left, wait a minute, and you'll have steaming hot water." },
-      { text: "If the water isn't hot, turn the boiler on 30 minutes before showering (bathroom wall switch). Turn it off after." },
+      { text: "On sunny days you shouldn't need the boiler for at least 2 to 3 showers in a row. From the 3rd person onwards, a boost is a safe bet." },
+      { text: "Need a boost? The timed boiler switch (bathroom wall) heats the rooftop tank and turns itself off. Give it its time before showering. Levels go from bottom to top:" },
+      { text: "L1 (bottom): 15 min, a small boost." },
+      { text: "L2: 30 min, enough for a shower." },
+      { text: "L3: 1 hour, enough for 2 or more showers." },
+      { text: "L4 (top): 2 hours, enough for everybody (all 4 guests)." },
       { text: "Water pump switch: kitchen wall near the stove. Do not turn it off. If pressure feels low, check the switch is ON." },
       { text: "Tap water: great for cooking 🍳. Use bottled water for drinking 💧", highlight: true },
       { text: "Electricity is precious on the island 💡. Keep windows and doors closed when the AC is running.", highlight: true },
@@ -134,7 +139,7 @@ export interface FarewellChecklistItem {
 export const farewellChecklistItems: FarewellChecklistItem[] = [
   { text: "Windows & doors closed" },
   { text: "AC, lights and appliances off" },
-  { text: "Fridge, cooker and water pump (kitchen wall) stay on. Bathroom boiler switch needs to stay off.", highlight: true },
+  { text: "Fridge, cooker and water pump (kitchen wall) stay on.", highlight: true },
   { text: "All keys back in the right lockbox" },
   { text: "Cipher scrambled before you go" },
 ];
