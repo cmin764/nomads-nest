@@ -130,7 +130,7 @@ export const termsAndConditions: LegalPage = {
         [
           "On departure, please follow the ",
           { text: "farewell checklist", href: "/guide#farewell-checklist" },
-          " on this website: take out rubbish, wash any used dishes and utensils, close and lock all windows and doors, and return both keys to the lockbox.",
+          " on this website: close and lock all windows and doors, and return both keys to the lockbox. Washing dishes and taking out rubbish is appreciated but not required.",
         ],
       ],
     },

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { farewellChecklistItems } from "@/data/guide-content";
+import { farewellChecklistItems, farewellNote } from "@/data/guide-content";
 import FadeIn from "@/components/fade-in";
 import { cn } from "@/lib/utils";
 
@@ -148,6 +148,10 @@ export default function FarewellChecklist() {
             );
           })}
         </div>
+
+        <p className="mt-6 text-[14px] font-light italic leading-[1.75] text-nn-muted">
+          {farewellNote}
+        </p>
 
         {allDone ? (
           <p className="mt-6 font-heading font-light italic text-[17px] text-gold-text">

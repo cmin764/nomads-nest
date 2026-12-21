@@ -69,7 +69,7 @@ export const guideSections: GuideSection[] = [
       { text: "If an essential item seems to be missing, it's most likely with our cleaner for washing/drying. Just let us know and we'll sort it out.", highlight: true },
 
       { text: "Cleaning Essentials", heading: true },
-      { text: "Wash dishes before leaving." },
+      { text: "Leaving the dishes washed is a lovely touch, though never required." },
       { text: "Clean the espresso machine after use. Fill with bottled water only (avoids limestone buildup). Discard any stuck coffee or milk from the utensils." },
       { text: "Washing machine: firmly push the lid until the lock icon appears, otherwise it won't start. Press and hold Start for 3 seconds to begin. Detergent and fabric softener are under the sink." },
     ],
@@ -99,7 +99,7 @@ export const guideSections: GuideSection[] = [
       { text: "Carbon monoxide detector: portable device on the bedroom glass table." },
 
       { text: "Trash & Pest Control", heading: true },
-      { text: "Take the trash out regularly (and before check-out) to the green dumpsters outside the complex, on the main street 🗑️" },
+      { text: "Take the trash out regularly to the green dumpsters outside the complex, on the main street. Doing it once more before check-out is a kind gesture, not a duty 🗑️" },
       { text: "⚠️ Do not leave trash in the complex unsupervised. Animals will come by and tear the bags apart.", highlight: true },
       { text: "If you're troubled by cats (or allergies), feel free to turn on the pest repellent on the terrace." },
 
@@ -135,8 +135,9 @@ export const farewellChecklistItems: FarewellChecklistItem[] = [
   { text: "Windows & doors closed" },
   { text: "AC, lights and appliances off" },
   { text: "Fridge, cooker and water pump (kitchen wall) stay on. Bathroom boiler switch needs to stay off.", highlight: true },
-  { text: "Dishes clean" },
-  { text: "Trash out" },
   { text: "All keys back in the right lockbox" },
   { text: "Cipher scrambled before you go" },
 ];
+
+export const farewellNote =
+  "Washing your dishes and taking the trash out before you go is never required. We do love it when guests do: it says a lot about the kind of people we hope to host. 💙";
