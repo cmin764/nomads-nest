@@ -4,6 +4,7 @@ export interface GuideItem {
   heading?: boolean;   // renders as subsection h3
   note?: boolean;      // italic/muted - for soft notes
   url?: string;        // makes the whole item a link
+  indent?: boolean;    // nested under the item above
 }
 
 export interface GuideSection {
@@ -42,11 +43,11 @@ export const guideSections: GuideSection[] = [
       { text: "Water & Energy", heading: true },
       { text: "Hot Water: Rooftop solar heater works like magic ☀️. Drag the knob to the left, wait a minute, and you'll have steaming hot water." },
       { text: "On sunny days you shouldn't need the boiler for at least 2 to 3 showers in a row. From the 3rd person onwards, a boost is a safe bet." },
-      { text: "Need a boost? The timed boiler switch (bathroom wall) heats the rooftop tank and turns itself off. Give it its time before showering. Levels go from bottom to top:" },
-      { text: "L1 (bottom): 15 min, a small boost." },
-      { text: "L2: 30 min, enough for a shower." },
-      { text: "L3: 1 hour, enough for 2 or more showers." },
-      { text: "L4 (top): 2 hours, enough for everybody (all 4 guests)." },
+      { text: "Need a boost? The timed switch on the bathroom wall heats the rooftop tank and turns itself off:" },
+      { text: "L4 (top): 2 hours, enough for everybody (all 4 guests).", indent: true },
+      { text: "L3: 1 hour, enough for 2 or more showers.", indent: true },
+      { text: "L2: 30 min, enough for a shower.", indent: true },
+      { text: "L1 (bottom): 15 min, a small boost.", indent: true },
       { text: "Water pump switch: kitchen wall near the stove. Do not turn it off. If pressure feels low, check the switch is ON." },
       { text: "Tap water: great for cooking 🍳. Use bottled water for drinking 💧", highlight: true },
       { text: "Electricity is precious on the island 💡. Keep windows and doors closed when the AC is running.", highlight: true },
@@ -58,7 +59,7 @@ export const guideSections: GuideSection[] = [
 
       { text: "Connectivity & Entertainment 📺🌐", heading: true },
       { text: "Wi-Fi password: check the intro text on the living area rounded table." },
-      { text: "HDMI cable for laptop in TV table's right bottom shelf, along with an Ethernet cable, USB adapter, and multi-socket power adapter. Put everything back after use." },
+      { text: "Cables and adapters (HDMI, Ethernet, USB, multi-socket power) are in the TV table drawers. Put everything back after use." },
       { text: "Socket adapters (UK to EU) already available in most plugs." },
       { text: "Pin your country of origin on the cork Earth globe if yours isn't already marked 🌎" },
     ],

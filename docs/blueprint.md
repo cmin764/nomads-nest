@@ -519,13 +519,13 @@ description: `Photos of the ${categoryName} at Nomad's Nest, Ayia Napa.`
 
   ┌────────────────────────────────────────────────────┐
   │ Airbnb                                             │
-  │    Superhost · 4.83 ★ · Self check-in             │  →
+  │    4.81 ★ · Our own local guidebook               │  →
   ├ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ┤
   │ Having a discount code?                        ⌄  │  ← collapsible accordion
   └────────────────────────────────────────────────────┘
   ┌────────────────────────────────────────────────────┐
   │ Booking.com                                        │
-  │    9.7 Exceptional · 10/10 value for money        │  →
+  │    8.9 Fabulous · 10% off for Genius members      │  →
   └────────────────────────────────────────────────────┘
   ┌────────────────────────────────────────────────────┐
   │ HomeExchange                                       │

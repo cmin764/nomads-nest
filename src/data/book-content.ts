@@ -19,6 +19,7 @@ export const pricingSeasons: PricingSeason[] = [
   { label: "December – February", price: "Closed", closed: true },
 ];
 
+// Ratings and GuestPoints are copied by hand from each listing, as of December 2026.
 export const platformLinks: PlatformLink[] = [
   {
     name: "Airbnb",
@@ -30,7 +31,7 @@ export const platformLinks: PlatformLink[] = [
     name: "Booking.com",
     brand: "booking",
     url: "https://www.booking.com/hotel/cy/nomads-nest-quiet-flat-with-terrace-in-ayia-napa.html",
-    subtitle: "8.9 Fabulous · 10% Genius discount",
+    subtitle: "8.9 Fabulous · 10% off for Genius members",
   },
   {
     name: "HomeExchange",

@@ -69,7 +69,8 @@ export default function GuideSection({ section }: GuideSectionProps) {
                 key={i}
                 className={cn(
                   "flex gap-[14px] items-start py-[14px] text-[15px] font-light leading-[1.75]",
-                  !isLast && "border-b border-border"
+                  !isLast && "border-b border-border",
+                  item.indent && "ml-[26px]"
                 )}
               >
                 <span className="shrink-0 mt-[3px] text-[12px] text-gold-text" aria-hidden>
