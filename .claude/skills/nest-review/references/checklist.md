@@ -1,4 +1,4 @@
-# Frontend Review Checklist — Nomad's Nest
+# Nest Review Checklist: Nomad's Nest
 
 Rules ordered by user-impact priority. IDs are used in review findings.
 Skip rules that `bun run build` or `bun run lint` already catches automatically.
