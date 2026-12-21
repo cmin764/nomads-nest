@@ -42,7 +42,7 @@ export const platformLinks: PlatformLink[] = [
 
 export const fees = [
   { label: "Extra guests (3rd+)", value: "+€7 / person / night" },
-  { label: "Cleaning fee", value: "€70 compulsory" },
+  { label: "Cleaning fee", value: "€85 compulsory" },
 ];
 
 export const discounts = [
