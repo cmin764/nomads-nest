@@ -16,7 +16,7 @@ allowed-tools: [Read, Glob, Grep, Bash]
 
 ## Step 1: Verify CI passes first
 
-Run `bun run build && bun run lint`. If either fails, report the errors at the top and stop — fix those before continuing.
+Run `bun run typecheck && bun run lint && bun run build`. If any fails, report the errors at the top and stop — fix those before continuing.
 
 ---
 

@@ -154,7 +154,7 @@ This project has no Server Actions. Apply these rules only if actions are introd
 
 **A6** — Landmark regions must be present: `<header>`, `<nav>`, `<main>`, `<footer>`. Flag any page that bypasses the root layout or adds content outside these landmarks.
 
-**A7** — Color contrast: the gold-on-cream pairing (`#C9A84C` on `#faf9f6`) is approximately 2.4:1 — it fails WCAG AA for body text. Flag any new UI that uses this combination for non-decorative text and note a contrast check is needed.
+**A7** — Color contrast: `--gold` (`#B8924A`) on the light `--bg` (`#F5F2EC`) is 2.6:1, below WCAG AA for body text. Small gold text and links must use `text-gold-text` (`--gold-text`, 5.4:1). `text-gold` is for icons, fills and large display type only. Flag any new non-decorative small text in `text-gold`.
 
 **A8** — Focus must be visible on all interactive elements. The existing `focus-visible:ring-*` on shadcn Button is correct. Custom `<button>` elements must not suppress the browser default without a replacement.
 
@@ -172,7 +172,7 @@ This project has no Server Actions. Apply these rules only if actions are introd
 
 **CI3** — Critical interactive flows (gallery lightbox, check-in tab switching, farewell checklist persistence, theme toggle) warrant at least a smoke test. Flag new interactive flows that lack coverage.
 
-**CI4** — The CI workflow runs `bun run lint` then `bun run build`. Do not add steps that require secrets or external services — the pipeline is intentionally simple and must stay green on every push.
+**CI4** — The CI workflow runs `bun run typecheck`, then `bun run lint`, then `bun run build`. Do not add steps that require secrets or external services: the pipeline is intentionally simple and must stay green on every push.
 
 ---
 
