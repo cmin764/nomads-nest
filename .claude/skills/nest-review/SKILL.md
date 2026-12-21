@@ -1,11 +1,11 @@
 ---
-name: frontend-review
+name: nest-review
 description: Nomad's Nest — self-review of React/Next.js 16 App Router code before merge. Covers the project's specific stack (Tailwind v4, shadcn/ui, framer-motion, bun, no CMS) against Next.js patterns, TypeScript, caching, performance, image pipeline, security (CVE-2025-29927), accessibility, copy/voice conventions, and code quality.
 argument-hint: [full]
 allowed-tools: [Read, Glob, Grep, Bash]
 ---
 
-# Frontend Review — Nomad's Nest
+# Nest Review: Nomad's Nest
 
 ## Mode detection
 
@@ -26,7 +26,7 @@ Run `bun run build && bun run lint`. If either fails, report the errors at the t
 
 Run `git branch --show-current` to get the current branch.
 
-Run `git diff main...HEAD --name-only -- '*.tsx' '*.ts' '*.css' 'next.config.ts' '.github/**'` to list changed files. If the list is empty and you are on a branch other than `main`, fall back to `git diff HEAD~1 --name-only`. If on `main` with no changes, stop and report: "No diff found — run on a feature branch, or use `/frontend-review full` to audit the entire codebase."
+Run `git diff main...HEAD --name-only -- '*.tsx' '*.ts' '*.css' 'next.config.ts' '.github/**'` to list changed files. If the list is empty and you are on a branch other than `main`, fall back to `git diff HEAD~1 --name-only`. If on `main` with no changes, stop and report: "No diff found — run on a feature branch, or use `/nest-review full` to audit the entire codebase."
 
 Run `git diff main...HEAD -- '*.tsx' '*.ts' '*.css' 'next.config.ts' '.github/**'` for the full patch.
 
@@ -43,7 +43,7 @@ Use `Glob("src/**/*.{tsx,ts}")` to enumerate all source files. Read every file, 
 
 ## Step 3: Apply the checklist
 
-Read `.claude/skills/frontend-review/references/checklist.md`.
+Read `.claude/skills/nest-review/references/checklist.md`.
 
 Evaluate every rule against the gathered code. In diff mode, focus findings on changed files but still apply cross-cutting rules (layout, security headers, image pipeline) by reading related files when a change could affect them.
 
@@ -83,7 +83,7 @@ After the report, apply fixes for all 🔴 Critical findings using the Edit tool
 ## Output template
 
 ```
-## Frontend Review — [diff | full]
+## Nest Review: [diff | full]
 
 Branch: `<branch>` vs `main`
 Files reviewed: <n>

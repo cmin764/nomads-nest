@@ -185,7 +185,7 @@ To update (e.g. price change): edit the doc first, reflect in the data file, run
 
 ### Custom commands
 
-`.claude/skills/frontend-review/` — run `/frontend-review` before merging any branch. Performs a structured 7-step code review covering React/Next.js App Router patterns, TypeScript, Tailwind v4, caching, Server Actions, security (incl. CVE-2025-29927), accessibility, and project conventions.
+`.claude/skills/nest-review/`: run `/nest-review` before merging any branch. Performs a structured 7-step code review covering React/Next.js App Router patterns, TypeScript, Tailwind v4, caching, Server Actions, security (incl. CVE-2025-29927), accessibility, and project conventions.
 
 ## Known console violations
 
