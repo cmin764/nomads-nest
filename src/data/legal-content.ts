@@ -137,7 +137,7 @@ export const termsAndConditions: LegalPage = {
     {
       heading: "Additional Fees",
       body: [
-        "A compulsory cleaning fee of €85 applies to all stays.",
+        "A compulsory cleaning fee of €70 applies to all stays.",
         "A surcharge of €7 per person per night applies to the third and fourth guests.",
         "Damage beyond normal wear and tear will be charged to the guest responsible.",
       ],
