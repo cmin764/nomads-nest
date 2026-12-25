@@ -192,7 +192,7 @@ Full CDN base: `https://images.squarespace-cdn.com/content/v1/67d9d32c574702393c
 
 **Additional fees/rules**:
 - Extra guests: +€7/person/night
-- €85 compulsory cleaning fee
+- €70 compulsory cleaning fee
 - Discount: weekly 5%, monthly 30%
 - 4 persons max capacity
 - 3 nights minimum stay
